@@ -57,33 +57,13 @@ OTM 6
 LRU 8
 ```
 
-## Testes
-
-```bash
-python -m unittest discover -s tests -t . -v
-```
-
-Os testes cobrem:
-
-- o exemplo e os três casos de teste da especificação;
-- casos de borda (sequência vazia, um quadro, quadros suficientes,
-  quadros insuficientes, parâmetros inválidos);
-- leitura/validação do arquivo e mensagens de erro;
-- formato da saída e execução ponta a ponta (arquivo e stdin).
-
 ## Estrutura
+
+Todo o código-fonte está consolidado em um único arquivo Python:
 
 ```
 .
-├── main.py                     # interface de linha de comando
-├── simulador/
-│   ├── __init__.py
-│   ├── algoritmos.py           # FIFO, OTM e LRU
-│   ├── leitor.py               # leitura e validação da entrada
-│   └── simulador.py            # execução e formatação da saída
-├── tests/
-│   ├── test_algoritmos.py
-│   └── test_simulador.py
+├── main.py                     # leitura, algoritmos FIFO/OTM/LRU, saída e CLI
 ├── casos_de_teste/
 │   ├── exemplo.txt
 │   ├── caso1.txt
