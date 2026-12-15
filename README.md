@@ -41,12 +41,6 @@ Exemplo (`casos_de_teste/exemplo.txt`):
 python main.py casos_de_teste/exemplo.txt
 ```
 
-Também é possível ler da entrada padrão:
-
-```bash
-python main.py < casos_de_teste/exemplo.txt
-```
-
 ## Saída
 
 Uma linha por algoritmo, no formato `SIGLA faltas`:
@@ -59,11 +53,11 @@ LRU 8
 
 ## Estrutura
 
-Todo o código-fonte está consolidado em um único arquivo Python:
+Todo o código-fonte está em um único arquivo Python:
 
 ```
 .
-├── main.py                     # leitura, algoritmos FIFO/OTM/LRU, saída e CLI
+├── main.py                     # leitura do arquivo, algoritmos FIFO/OTM/LRU e saída
 ├── casos_de_teste/
 │   ├── exemplo.txt
 │   ├── caso1.txt
